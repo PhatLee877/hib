@@ -1,0 +1,5 @@
+local blockedNames = {"Ten1", "Ten2", "Comedeath3421"}
+if table.find(blockedNames, game.Players.LocalPlayer.Name) then
+    game.Players.LocalPlayer:Kick("You can't use this script anymore")
+    return
+end
